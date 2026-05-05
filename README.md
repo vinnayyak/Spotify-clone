@@ -37,7 +37,7 @@ Check it out here 👇
 ---
 
 ## 👨‍💻 Author
-Developed by **[Prajjwal Mathur](https://github.com/pra90mathur)**  
+Developed by **[Vinayak](https://github.com/vinnayyak)**  
 
 ---
 
