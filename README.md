@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎵 Spotify Homepage Clone (HTML + CSS)
 
 A simple **Spotify homepage clone** built with **HTML and CSS**.  
@@ -41,3 +42,6 @@ Developed by **[Prajjwal Mathur](https://github.com/pra90mathur)**
 ---
 
 ✨ Feel free to fork this repo, star ⭐ it, and contribute!  
+=======
+# Spotify-clone
+>>>>>>> origin/main
